@@ -2,7 +2,7 @@
 
 This project contains two A/B test analyses completed as the final assignment of Module 2 Sprint 2 at Turing College. Each analysis follows the same structure: goal definition, metric selection, SRM check, statistical testing, and a final recommendation.
 
-For a Fast Food Marketing Campaign there is a Dashboard linked as PDF. Interactive version is available on Looker Studio (now called Data Studio) via the links below:
+For a Fast Food Marketing Campaign there is a Dashboard linked as PDF. Interactive version is available on Looker Studio (now called Data Studio) via the link below:
 
 - **Fast Food Marketing Campaign Dashboard:** https://datastudio.google.com/reporting/d834e3d0-f5b5-4202-bf9b-32e33332b0ce
 
